@@ -1,5 +1,8 @@
 # rss-cli
 
+[![CI](https://github.com/dzimet/rss-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/dzimet/rss-cli/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A composable RSS/Atom/RDF toolkit in Rust. One static binary; every output is
 JSON, TSV, or plain text so it composes in pipes and shells.
 
