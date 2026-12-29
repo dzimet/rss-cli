@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Sample Podcast</title>
+    <link>https://example.com/podcast</link>
+    <description>A feed exercising the common RSS quirks</description>
+    <language>en-us</language>
+    <image>
+      <url>https://example.com/podcast/art.jpg</url>
+      <title>Sample Podcast</title>
+      <link>https://example.com/podcast</link>
+    </image>
+    <item>
+      <title>Episode One</title>
+      <link>https://example.com/podcast/ep1</link>
+      <guid isPermaLink="false">ep-001</guid>
+      <dc:date>2026-12-01T10:00:00Z</dc:date>
+      <description><![CDATA[<p>First episode notes</p>]]></description>
+      <itunes:author>Jane Doe</itunes:author>
+      <category>tech</category>
+      <enclosure url="https://example.com/ep1.mp3" length="12345678" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Episode Two</title>
+      <link>https://example.com/podcast/ep2</link>
+      <guid isPermaLink="false">ep-002</guid>
+      <pubDate>Mon, 22 Dec 2026 08:30:00 GMT</pubDate>
+      <description>Plain text notes</description>
+      <enclosure url="https://example.com/ep2.mp3" length="23456789" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
